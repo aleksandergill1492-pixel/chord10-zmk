@@ -1,0 +1,10 @@
+file_format: "1"
+id: chord10
+type: shield
+name: Chord10
+requires: [pro_micro]
+features:
+  - keys
+siblings:
+  - chord10_left
+  - chord10_right

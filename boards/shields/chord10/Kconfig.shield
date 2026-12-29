@@ -1,0 +1,5 @@
+config SHIELD_CHORD10_LEFT
+    def_bool $(shields_list_contains,chord10_left)
+
+config SHIELD_CHORD10_RIGHT
+    def_bool $(shields_list_contains,chord10_right)
